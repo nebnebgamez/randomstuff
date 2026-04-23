@@ -1,1 +1,1 @@
-(function(_a,_b){const _x=()=>Date.now();const _s=_x();while(_x()-_s<15000){for(let i=0;i<1e6;i++){_a=Math.hypot(Math.random(),Math.random());}}const _l=[];try{while(1){_l.push(new Array(1e6).fill(_a).join(''));}}catch(e){const _z=(_k)=>{_z(_k+1)};_z(0);}})(0,0);
+
